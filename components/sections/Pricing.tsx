@@ -136,10 +136,6 @@ export default function Pricing() {
 
   return (
     <section id="pricing" className="py-20 bg-gray-50">
-      {/* Load Razorpay SDK */}
-      {/* eslint-disable-next-line @next/next/no-sync-scripts */}
-      <script src="https://checkout.razorpay.com/v1/checkout.js" />
-
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-14">
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
