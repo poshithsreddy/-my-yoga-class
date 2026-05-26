@@ -61,7 +61,7 @@ export default function Footer() {
           <p className="text-sm text-gray-500">© 2025 My Yoga Class Pty Ltd. All rights reserved.</p>
           <p className="text-sm text-gray-500">
             Prices in <span className="text-gray-300 font-medium">AUD</span>. Payments secured by{" "}
-            <span className="text-gray-300 font-medium">Stripe</span>.
+            <span className="text-gray-300 font-medium">PayPal</span>.
           </p>
         </div>
       </div>

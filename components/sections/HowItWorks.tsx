@@ -15,9 +15,9 @@ const steps = [
   },
   {
     number: "03",
-    title: "Join Live via Google Meet",
+    title: "Join Live via Zoom",
     description:
-      "Get your Meet link by email. Join from your phone, tablet, or laptop — no downloads, no fuss. Your teacher sees and guides you in real time.",
+      "Get your Zoom link by email. Join from your phone, tablet, or laptop — no fuss. Your teacher sees and guides you in real time.",
     icon: "📱",
   },
 ];

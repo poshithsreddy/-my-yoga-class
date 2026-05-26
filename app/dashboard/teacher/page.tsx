@@ -85,23 +85,23 @@ export default function TeacherDashboard() {
                 <div className="bg-green-50 rounded-xl p-4">
                   <p className="text-sm text-gray-500">Next payout</p>
                   <p className="text-2xl font-bold text-green-700">AUD $446</p>
-                  <p className="text-gray-400 text-xs mt-1">Paid out every 2 weeks via Stripe</p>
+                  <p className="text-gray-400 text-xs mt-1">Paid out every 2 weeks via bank transfer</p>
                 </div>
                 <p className="text-xs text-gray-400 mt-3">
-                  You earn 80% of each session fee. Payouts processed automatically via Stripe Connect.
+                  You earn 80% of each session fee. Payouts processed via NEFT/UPI bank transfer.
                 </p>
               </div>
 
-              {/* Meet link */}
+              {/* Zoom link */}
               <div className="bg-white rounded-2xl p-5 shadow-sm">
-                <h3 className="font-bold text-gray-900 mb-3">Your Google Meet Link</h3>
+                <h3 className="font-bold text-gray-900 mb-3">Your Zoom Link</h3>
                 <input
                   type="text"
-                  placeholder="https://meet.google.com/xxx-xxxx-xxx"
+                  placeholder="https://zoom.us/j/your-meeting-id"
                   className="w-full px-3 py-2 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-purple-500"
                 />
                 <button className="mt-2 w-full bg-purple-600 hover:bg-purple-700 text-white text-sm font-medium py-2 rounded-lg transition-colors">
-                  Save Meet Link
+                  Save Zoom Link
                 </button>
                 <p className="text-xs text-gray-400 mt-2">
                   This link will be shared with students upon booking confirmation.

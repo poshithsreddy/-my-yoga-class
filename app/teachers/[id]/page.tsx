@@ -107,7 +107,7 @@ export default function TeacherProfilePage({ params }: { params: { id: string } 
                 <h2 className="font-bold text-gray-900 text-lg mb-4">How Sessions Work</h2>
                 <div className="space-y-3">
                   {[
-                    { icon: Video, text: "All sessions via Google Meet — no downloads" },
+                    { icon: Video, text: "All sessions via Zoom — join from any device" },
                     { icon: Clock, text: "60-minute sessions, recorded for 48h replay" },
                     { icon: Calendar, text: "Book 24h in advance, cancel up to 4h before" },
                   ].map(({ icon: Icon, text }) => (

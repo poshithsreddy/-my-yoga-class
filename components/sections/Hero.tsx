@@ -24,7 +24,7 @@ export default function Hero() {
             </h1>
 
             <p className="text-lg sm:text-xl text-gray-600 mb-8 leading-relaxed">
-              1-on-1 &amp; Group Classes — Available 24/7, Live via Google Meet.
+              1-on-1 &amp; Group Classes — Available 24/7, Live via Zoom.
               <br className="hidden sm:block" />
               No commute. No studio fees. Just yoga, from home.
             </p>
@@ -74,7 +74,7 @@ export default function Hero() {
                 <div className="text-center p-8">
                   <div className="text-8xl mb-4">🧘‍♀️</div>
                   <p className="text-purple-700 font-semibold text-lg">Live 1-on-1 Yoga Session</p>
-                  <p className="text-gray-500 text-sm mt-1">via Google Meet · AEST timezone</p>
+                  <p className="text-gray-500 text-sm mt-1">via Zoom · AEST timezone</p>
                 </div>
               </div>
 

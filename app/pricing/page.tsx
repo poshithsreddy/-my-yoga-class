@@ -5,34 +5,38 @@ import { Check } from "lucide-react";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Pricing – My Yoga Class | AUD Plans for Australia",
-  description: "Simple AUD pricing for live online yoga. Group classes from $49/month. 1-on-1 sessions from $99/month. Free first class, cancel anytime.",
+  title: "Pricing – My Yoga Class | AUD Session Packs for Australia",
+  description: "Simple AUD pricing for live 1-on-1 yoga on Zoom. First class free, then single sessions or bundles from $22/session. No lock-in, 30-day guarantee.",
 };
 
 const faqs = [
   {
-    q: "How does the free trial work?",
-    a: "Book any group class or a 1-on-1 intro session at no cost — no credit card required. After your trial, choose a plan if you'd like to continue.",
+    q: "How does the free first class work?",
+    a: "Book your first 60-minute 1-on-1 session at zero cost — no credit card required. A real teacher joins you live on Zoom and tailors the session to your goals.",
   },
   {
-    q: "Can I switch plans?",
-    a: "Yes, upgrade or downgrade anytime from your dashboard. Changes take effect on your next billing cycle.",
+    q: "What is a session pack?",
+    a: "Instead of a monthly subscription, you buy a bundle of sessions upfront and use them at your own pace within the validity window (6–14 weeks depending on the pack). No auto-renewals, ever.",
   },
   {
     q: "What payment methods are accepted?",
-    a: "We accept all major credit and debit cards (Visa, Mastercard, Amex) and PayPal through Stripe. All prices are in AUD.",
+    a: "We accept PayPal balance, all major credit/debit cards (Visa, Mastercard, Amex), and bank transfer — all processed securely via PayPal. All prices are in AUD.",
   },
   {
     q: "Is there a lock-in contract?",
-    a: "Never. Cancel anytime from your dashboard — no questions asked. We offer a 30-day money-back guarantee.",
+    a: "No lock-in at all. Session packs are one-off purchases. We also offer a 30-day satisfaction guarantee — if you're not happy, contact us for a refund.",
   },
   {
-    q: "What happens to unused 1-on-1 sessions?",
-    a: "Unused sessions roll over for up to 30 days. After that they expire, but you can always pause your plan instead.",
+    q: "What happens to unused sessions?",
+    a: "Sessions are valid for the number of weeks stated on your pack (e.g. 10 weeks for the Flow Pack). We recommend booking regularly to get the most value.",
   },
   {
     q: "How are classes delivered?",
-    a: "All classes are live via Google Meet. You'll receive a link by email before each session. Works on any device — no downloads needed.",
+    a: "All sessions are 60 minutes, live 1-on-1 via Zoom. You'll receive a Zoom link by email before each session. Works on any device.",
+  },
+  {
+    q: "Can I upgrade my pack later?",
+    a: "Yes. If you start with a Single Session, you can purchase any bundle pack afterwards. Your remaining single sessions stay active.",
   },
 ];
 
@@ -60,14 +64,14 @@ export default function PricingPage() {
             <h2 className="text-2xl font-bold text-gray-900 mb-8 text-center">Every Plan Includes</h2>
             <div className="grid sm:grid-cols-2 gap-4">
               {[
-                "Live classes via Google Meet",
+                "Live 60-min sessions via Zoom",
                 "AEST-friendly scheduling",
                 "Certified, vetted teachers",
                 "All experience levels welcome",
-                "Class notes & resources",
+                "Email recap & practice notes",
                 "Mobile & desktop friendly",
-                "Cancel or pause anytime",
-                "30-day money-back guarantee",
+                "No lock-in, no auto-renewal",
+                "30-day satisfaction guarantee",
               ].map((item) => (
                 <div key={item} className="flex items-center gap-3 p-4 bg-gray-50 rounded-xl">
                   <Check size={18} className="text-green-500 shrink-0" />

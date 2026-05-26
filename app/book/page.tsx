@@ -39,7 +39,7 @@ export default function BookPage() {
               Your free trial class has been confirmed for{" "}
               <span className="font-semibold text-gray-800">{selected}</span>.
               <br /><br />
-              A Google Meet link will be sent to your email 30 minutes before the session.
+              A Zoom link will be sent to your email 30 minutes before the session.
             </p>
             <Link
               href="/dashboard/student"
@@ -77,7 +77,7 @@ export default function BookPage() {
               <div className="grid grid-cols-3 gap-4 mb-8">
                 {[
                   { icon: Clock, label: "Duration", value: "60 minutes" },
-                  { icon: Video, label: "Platform", value: "Google Meet" },
+                  { icon: Video, label: "Platform", value: "Zoom" },
                   { icon: Calendar, label: "Booking", value: "Free trial" },
                 ].map(({ icon: Icon, label, value }) => (
                   <div key={label} className="bg-gray-50 rounded-xl p-4 text-center">
